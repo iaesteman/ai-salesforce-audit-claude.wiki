@@ -1,5 +1,3 @@
-# Installation
-
 ![Getting Started](https://raw.githubusercontent.com/iaesteman/ai-salesforce-audit-claude/main/images/getting-started-banner.svg)
 
 ---
